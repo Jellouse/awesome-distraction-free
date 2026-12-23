@@ -64,10 +64,11 @@ Distraction-free web browsing tools
 
 ## Sounds
 
-| Name                                   | Description       | Platform | License     | Price |
-| -------------------------------------- | ----------------- | -------- | ----------- | ----- |
-| [myNoise](https://mynoise.net)         | Background noises | Web      | proprietary | free  |
-| [Noises.Online](https://noises.online) | Background noises | Web      | proprietary | free  |
+| Name                                              | Description                 | Platform | License     | Price |
+| ------------------------------------------------- | --------------------------- | -------- | ----------- | ----- |
+| [Meditation room](https://meditate.humansize.de/) | Spatial ambient soundscapes | Web      | proprietary | free  |
+| [myNoise](https://mynoise.net)                    | Background noises           | Web      | proprietary | free  |
+| [Noises.Online](https://noises.online)            | Background noises           | Web      | proprietary | free  |
 
 ## Time tracking
 
